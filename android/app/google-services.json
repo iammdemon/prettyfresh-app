@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "320877687899",
+    "project_id": "prettyfresh",
+    "storage_bucket": "prettyfresh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320877687899:android:1e99f5dd96c86c49dc7b7e",
+        "android_client_info": {
+          "package_name": "com.prettyfresh.prettyfresh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "320877687899-c39tff16ocdti2uo0cne0c0dgm2uqhk0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.prettyfresh.prettyfresh",
+            "certificate_hash": "478352c1adfdebd389ba6a9547822104b018aa28"
+          }
+        },
+        {
+          "client_id": "320877687899-hqjkiptqr7bpbn9mgctl75s1b9copdco.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOTXpbz6B3r4zsmUYSKVMi0Zp3CqXzOao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "320877687899-hqjkiptqr7bpbn9mgctl75s1b9copdco.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
